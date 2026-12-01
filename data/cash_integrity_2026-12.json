@@ -1,0 +1,384 @@
+{
+  "generated_at": "2026-12-01T07:01:06.276741+02:00",
+  "reporting_month": "2026-12",
+  "month_start": "2026-12-01",
+  "month_end_exclusive": "2027-01-01",
+  "sources": {
+    "turnover_cen": {
+      "status": "ok",
+      "rows": 0,
+      "notes": "Daily Turnover One Life via HO"
+    },
+    "turnover_gvs": {
+      "status": "ok",
+      "rows": 0,
+      "notes": "Daily Turnover GVS via GVS"
+    },
+    "turnover_edn": {
+      "status": "ok",
+      "rows": 0,
+      "notes": "Daily Turnover EDEN via EDN"
+    },
+    "credit_notes": {
+      "status": "ok",
+      "rows": 25,
+      "branch_rows": {
+        "HO": 47,
+        "EDN": 47,
+        "GVS": 47
+      },
+      "notes": "Fetched 141 rows across 3 branch calls, deduped to 25; branch filter appears non-isolating"
+    },
+    "overrides": {
+      "status": "ok",
+      "rows": 27,
+      "branch_rows": {
+        "HO": 27,
+        "EDN": 27,
+        "GVS": 27
+      },
+      "notes": "Fetched 81 rows across 3 branch calls, deduped to 27; branch filter appears non-isolating"
+    },
+    "discounts": {
+      "status": "ok",
+      "rows": 293,
+      "branch_rows": {
+        "HO": 293
+      },
+      "notes": "Fetched 293 rows across 1 branch calls, deduped to 293"
+    },
+    "pos_invoices": {
+      "status": "ok",
+      "rows": 488,
+      "branch_rows": {
+        "HO": 488,
+        "EDN": 488,
+        "GVS": 488
+      },
+      "notes": "Fetched 1464 rows across 3 branch calls, deduped to 488; branch filter appears non-isolating"
+    }
+  },
+  "store_labels": {
+    "CEN": "Centurion",
+    "EDN": "Edenvale",
+    "GVS": "Glen Village",
+    "UNK": "Unallocated"
+  },
+  "raw": {
+    "credit_notes": [],
+    "overrides": [
+      {
+        "timestamp": "2026-12-01T03:12:43.049000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2026-12-01T03:12:43.133000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T03:18:46.289000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T03:18:46.343000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2026-12-01T04:06:13.733000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2026-12-01T04:06:13.818000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T04:15:44.521000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T04:15:44.587000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2026-12-01T05:13:14.512000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2026-12-01T05:13:14.619000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T05:15:56.096000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T05:15:56.168000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2026-12-01T05:55:21.605000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2026-12-01T05:55:21.657000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T06:00:03.301000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T06:00:03.390000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2026-12-01T06:11:17.714000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2026-12-01T06:41:17.920000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2026-12-01T06:41:17.989000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T07:19:25.364000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T07:19:25.421000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2026-12-01T07:30:02.635000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T07:30:02.691000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T08:01:07.714000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2026-12-01T08:01:07.761000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2026-12-01T08:21:08.224000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2026-12-01T08:21:08.287000+02:00",
+        "date": "2026-12-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      }
+    ],
+    "discounts": [],
+    "invoice_headers": [],
+    "cashup_variances": {},
+    "turnover_by_store": {
+      "CEN": [],
+      "GVS": [],
+      "EDN": []
+    }
+  },
+  "diagnostics": [
+    "Fetched 141 rows across 3 branch calls, deduped to 25; branch filter appears non-isolating",
+    "Fetched 81 rows across 3 branch calls, deduped to 27; branch filter appears non-isolating",
+    "Fetched 293 rows across 1 branch calls, deduped to 293",
+    "Fetched 1464 rows across 3 branch calls, deduped to 488; branch filter appears non-isolating"
+  ],
+  "store_revenue_totals": {
+    "CEN": 0,
+    "GVS": 0,
+    "EDN": 0
+  },
+  "analysis": {
+    "sections": [
+      {
+        "key": "credit_notes",
+        "title": "Credit Note / Refund Monitor",
+        "summary": {
+          "total_count": 0,
+          "total_value": 0,
+          "by_store": {},
+          "by_staff": {},
+          "daily_trend": {}
+        }
+      },
+      {
+        "key": "cancellations",
+        "title": "Order Cancellation Monitor",
+        "summary": {
+          "total_count": 0,
+          "by_user": {},
+          "daily_counts": {},
+          "heatmap": []
+        }
+      },
+      {
+        "key": "overrides",
+        "title": "Override & Security Events",
+        "summary": {
+          "override_entries_total": 0,
+          "override_by_user": {},
+          "failed_passwords": [],
+          "forced_logouts": [],
+          "timeline": []
+        }
+      },
+      {
+        "key": "discounts",
+        "title": "Discount Analysis",
+        "summary": {}
+      },
+      {
+        "key": "transaction_patterns",
+        "title": "Transaction Pattern Analysis",
+        "summary": {}
+      },
+      {
+        "key": "cashup_variance",
+        "title": "Cash-Up Variance Trend",
+        "summary": {}
+      },
+      {
+        "key": "bank_deposit_reconciliation",
+        "title": "Bank Deposit Reconciliation",
+        "summary": {
+          "status": "placeholder",
+          "expected_cashups_by_store": {},
+          "manual_input_required": true
+        }
+      }
+    ],
+    "flags": [
+      {
+        "section": "bank_deposit_reconciliation",
+        "title": "Manual reconciliation required",
+        "detected": "Bank deposit reconciliation is a placeholder until bank statement imports are wired in. Manual input still required.",
+        "who": "Finance",
+        "when": "2026-12",
+        "severity": "low",
+        "store": "UNK",
+        "details": {}
+      }
+    ],
+    "risk_score": 1,
+    "risk_level": "green",
+    "flagged_counts": {
+      "bank_deposit_reconciliation": 1
+    }
+  }
+}
