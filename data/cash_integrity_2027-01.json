@@ -1,0 +1,288 @@
+{
+  "generated_at": "2027-01-01T07:00:50.583518+02:00",
+  "reporting_month": "2027-01",
+  "month_start": "2027-01-01",
+  "month_end_exclusive": "2027-02-01",
+  "sources": {
+    "turnover_cen": {
+      "status": "ok",
+      "rows": 0,
+      "notes": "Daily Turnover One Life via HO"
+    },
+    "turnover_gvs": {
+      "status": "ok",
+      "rows": 0,
+      "notes": "Daily Turnover GVS via GVS"
+    },
+    "turnover_edn": {
+      "status": "ok",
+      "rows": 0,
+      "notes": "Daily Turnover EDEN via EDN"
+    },
+    "credit_notes": {
+      "status": "ok",
+      "rows": 8,
+      "branch_rows": {
+        "HO": 18,
+        "EDN": 18,
+        "GVS": 18
+      },
+      "notes": "Fetched 54 rows across 3 branch calls, deduped to 8; branch filter appears non-isolating"
+    },
+    "overrides": {
+      "status": "ok",
+      "rows": 15,
+      "branch_rows": {
+        "HO": 15,
+        "EDN": 15,
+        "GVS": 15
+      },
+      "notes": "Fetched 45 rows across 3 branch calls, deduped to 15; branch filter appears non-isolating"
+    },
+    "discounts": {
+      "status": "ok",
+      "rows": 271,
+      "branch_rows": {
+        "HO": 271
+      },
+      "notes": "Fetched 271 rows across 1 branch calls, deduped to 271"
+    },
+    "pos_invoices": {
+      "status": "ok",
+      "rows": 281,
+      "branch_rows": {
+        "HO": 281,
+        "EDN": 281,
+        "GVS": 281
+      },
+      "notes": "Fetched 843 rows across 3 branch calls, deduped to 281; branch filter appears non-isolating"
+    }
+  },
+  "store_labels": {
+    "CEN": "Centurion",
+    "EDN": "Edenvale",
+    "GVS": "Glen Village",
+    "UNK": "Unallocated"
+  },
+  "raw": {
+    "credit_notes": [],
+    "overrides": [
+      {
+        "timestamp": "2027-01-01T04:27:29.049000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2027-01-01T04:27:29.118000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2027-01-01T05:15:49.956000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2027-01-01T05:15:50.034000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2027-01-01T06:00:06.617000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2027-01-01T06:00:06.680000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2027-01-01T06:07:40.748000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2027-01-01T06:37:40.927000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2027-01-01T06:37:41.026000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2027-01-01T07:30:03.728000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2027-01-01T07:30:03.791000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      },
+      {
+        "timestamp": "2027-01-01T08:01:05.440000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "Web Service Disconnected",
+        "type": "Other"
+      },
+      {
+        "timestamp": "2027-01-01T08:01:05.509000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Automate",
+        "category": "Information",
+        "event_description": "User logged out",
+        "type": "Logout"
+      },
+      {
+        "timestamp": "2027-01-01T08:40:04.739000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "User logged in",
+        "type": "Login"
+      },
+      {
+        "timestamp": "2027-01-01T08:40:04.784000+02:00",
+        "date": "2027-01-01",
+        "user_name": "Analytic",
+        "category": "Information",
+        "event_description": "Company Opened",
+        "type": "Connect to Company"
+      }
+    ],
+    "discounts": [],
+    "invoice_headers": [],
+    "cashup_variances": {},
+    "turnover_by_store": {
+      "CEN": [],
+      "GVS": [],
+      "EDN": []
+    }
+  },
+  "diagnostics": [
+    "Fetched 54 rows across 3 branch calls, deduped to 8; branch filter appears non-isolating",
+    "Fetched 45 rows across 3 branch calls, deduped to 15; branch filter appears non-isolating",
+    "Fetched 271 rows across 1 branch calls, deduped to 271",
+    "Fetched 843 rows across 3 branch calls, deduped to 281; branch filter appears non-isolating"
+  ],
+  "store_revenue_totals": {
+    "CEN": 0,
+    "GVS": 0,
+    "EDN": 0
+  },
+  "analysis": {
+    "sections": [
+      {
+        "key": "credit_notes",
+        "title": "Credit Note / Refund Monitor",
+        "summary": {
+          "total_count": 0,
+          "total_value": 0,
+          "by_store": {},
+          "by_staff": {},
+          "daily_trend": {}
+        }
+      },
+      {
+        "key": "cancellations",
+        "title": "Order Cancellation Monitor",
+        "summary": {
+          "total_count": 0,
+          "by_user": {},
+          "daily_counts": {},
+          "heatmap": []
+        }
+      },
+      {
+        "key": "overrides",
+        "title": "Override & Security Events",
+        "summary": {
+          "override_entries_total": 0,
+          "override_by_user": {},
+          "failed_passwords": [],
+          "forced_logouts": [],
+          "timeline": []
+        }
+      },
+      {
+        "key": "discounts",
+        "title": "Discount Analysis",
+        "summary": {}
+      },
+      {
+        "key": "transaction_patterns",
+        "title": "Transaction Pattern Analysis",
+        "summary": {}
+      },
+      {
+        "key": "cashup_variance",
+        "title": "Cash-Up Variance Trend",
+        "summary": {}
+      },
+      {
+        "key": "bank_deposit_reconciliation",
+        "title": "Bank Deposit Reconciliation",
+        "summary": {
+          "status": "placeholder",
+          "expected_cashups_by_store": {},
+          "manual_input_required": true
+        }
+      }
+    ],
+    "flags": [
+      {
+        "section": "bank_deposit_reconciliation",
+        "title": "Manual reconciliation required",
+        "detected": "Bank deposit reconciliation is a placeholder until bank statement imports are wired in. Manual input still required.",
+        "who": "Finance",
+        "when": "2027-01",
+        "severity": "low",
+        "store": "UNK",
+        "details": {}
+      }
+    ],
+    "risk_score": 1,
+    "risk_level": "green",
+    "flagged_counts": {
+      "bank_deposit_reconciliation": 1
+    }
+  }
+}
